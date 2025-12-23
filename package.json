@@ -1,0 +1,19 @@
+{
+  "name": "hello-world-lib",
+  "version": "1.0.0",
+  "description": "A simple Hello World library component",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "postinstall": "tsc"
+  },
+  "keywords": ["hello-world", "typescript", "library"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
